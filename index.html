@@ -33,7 +33,7 @@ p{margin:0}
 header.top{position:sticky;top:0;z-index:5;background:rgba(7,7,26,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;gap:18px;padding:12px max(5vw,16px);max-width:none}
 .brand{display:flex;align-items:center;gap:10px;font-family:"Russo One",sans-serif;text-decoration:none;margin-right:auto;font-size:16px}
-.brand img{width:32px;height:32px}
+.brand img{width:42px;height:42px}
 .menu{display:flex;gap:6px}
 .menu a{text-decoration:none;color:var(--dim);padding:8px 12px;border-radius:10px;font-weight:500}
 .menu a:hover{background:var(--panel);color:#fff}
@@ -55,6 +55,7 @@ header.top .wrap{display:flex;align-items:center;gap:18px;padding:12px max(5vw,1
   radial-gradient(900px 520px at 50% 0%,#24177a 0%,transparent 70%),var(--bg);padding-bottom:0}
 .badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:6px 12px;font-size:14px;color:#cfcaff;margin-bottom:22px}
 .badge i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
+.ava{width:clamp(150px,17vw,210px);height:auto;margin:0 auto 20px;border-radius:50%;box-shadow:0 0 60px -6px rgba(124,92,246,.75)}
 .hero h1 em{font-style:normal;color:var(--cyan)}
 .hero .lead{margin:20px auto 30px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
@@ -99,12 +100,12 @@ header.top .wrap{display:flex;align-items:center;gap:18px;padding:12px max(5vw,1
 @media(max-width:700px){.body2{grid-template-columns:1fr;height:auto}.res{max-height:220px}.card{max-height:none}}
 
 /* цифры */
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);background:var(--bg2)}
-.nums div{padding:28px max(2.5vw,16px);border-left:1px solid var(--line)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);background:radial-gradient(60% 140% at 50% 0%,#1f1766 0%,transparent 70%),var(--bg2);text-align:center}
+.nums div{padding:40px max(1.6vw,12px) 36px;border-left:1px solid var(--line)}
 .nums div:first-child{border-left:0}
-.nums b{display:block;font-family:"Russo One",sans-serif;font-weight:400;font-size:clamp(26px,3.4vw,42px);color:#fff}
-.nums b small{font-size:.55em;color:var(--cyan)}
-.nums div>span{color:var(--dim);font-size:15px}
+.nums b{display:block;font-family:"Russo One",sans-serif;font-weight:400;font-size:clamp(40px,5.4vw,76px);line-height:1.1;white-space:nowrap;font-variant-numeric:tabular-nums;color:transparent;background:linear-gradient(180deg,#fff 12%,#c4b5fd 52%,var(--cyan) 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 18px rgba(124,92,246,.6))}
+.nums b small{font-size:.5em;margin-left:.12em}
+.nums div>span{display:block;margin-top:8px;color:#c9c7ee;font-size:16px}
 @media(max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div:nth-child(3){border-left:0}.nums div:nth-child(n+3){border-top:1px solid var(--line)}}
 
 /* возможности — нумерованный список */
@@ -160,6 +161,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 </div></header>
 
 <section class="hero band" id="top"><div class="wrap">
+  <img class="ava" src="img/avatar.webp" width="512" height="512" alt="Majestic GOS Helper">
   <span class="badge"><i></i>Majestic RP · Россия Онлайн</span>
   <h1>Шпаргалка госника <em>под одной клавишей</em></h1>
   <p class="lead">Пишешь «угнал машину» или «12.8» — и прямо поверх игры видишь статью, наказание, розыск и нужна ли судимость.</p>
@@ -167,7 +169,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
     <a class="btn dl" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>Скачать для Windows</a>
     <a class="out" href="#show">Посмотреть</a>
   </div>
-  <p class="meta">Бесплатно · Windows 10 / 11 · v1.0 · 18,5 МБ</p>
+  <p class="meta">Бесплатно · Windows 10 / 11 · v1.1 · 18,8 МБ</p>
   <div class="frame" id="demo">
     <div class="bar"><i></i><i></i><i></i><span>Попробуй прямо здесь — сервер Orlando</span></div>
     <div class="app">
@@ -188,8 +190,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <div class="nums" aria-label="Цифры">
   <div><b><span class="cnt" data-from="0" data-to="22">22</span></b><span>сервера в двух проектах</span></div>
   <div><b><span class="cnt" data-from="0" data-to="31205">31205</span></b><span>статей уже внутри, без интернета</span></div>
-  <div><b><span class="cnt" data-from="20" data-to="1">1</span><small> сек</small></b><span>от клавиши до ответа</span></div>
-  <div><b><small>$</small><span class="cnt" data-from="1000" data-to="0">0</span></b><span>ни рекламы, ни регистрации</span></div>
+  <div><b><span class="cnt" data-from="20" data-to="1">1</span><small>сек</small></b><span>от клавиши до ответа</span></div>
+  <div><b><span class="cnt" data-from="1000" data-to="0">0</span>$</b><span>ни рекламы, ни регистрации</span></div>
 </div>
 
 <section class="band" id="feat"><div class="wrap">
